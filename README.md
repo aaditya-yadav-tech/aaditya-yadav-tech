@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Aaditya Yadav 👋
 
-<!--
-**aaditya-yadav-tech/aaditya-yadav-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student interested in programming, problem-solving and software development.
+
+### 🎓 About Me
+- Pursuing B.Tech in Computer Science Engineering
+- Learning C++ and Data Structures & Algorithms
+- Interested in Software Development
+- Exploring Web Development
+
+### 💻 Technical Skills
+- C++
+- C (Basics)
+- HTML
+
+### 📚 Currently Learning
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Problem Solving
+
+### 🚀 Goals
+- Improve programming skills
+- Build real-world projects
+- Contribute to open-source projects
+
+### 🤝 Connect With Me
+- LinkedIn: [My LinkedIn](https://linkedin.com/in/aaditya-yadav-53508830a)
+
+---
+⭐ Thanks for visiting my profile!
